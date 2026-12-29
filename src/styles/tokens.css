@@ -1,0 +1,99 @@
+/* Signal Atelier — Design System Tokens (strictly per instructions/design.md) */
+
+:root {
+  /* Light Mode (Default — Warm Alabaster) */
+  --bg-canvas: #F7F5F0;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFECE6;
+  --border-hairline: #E2DDD3;
+  --text-primary: #16181D;
+  --text-secondary: #525866;
+  --text-muted: #7A8291;
+  --accent-primary: #1B4D3E;
+  --accent-primary-hover: #143B30;
+  --accent-secondary: #B45309;
+
+  /* Grounding & Critic Status Tokens */
+  --status-cited-bg: #ECFDF5;
+  --status-cited-text: #065F46;
+  --status-cited-border: #A7F3D0;
+
+  --status-inference-bg: #FFFBEB;
+  --status-inference-text: #92400E;
+  --status-inference-border: #FDE68A;
+
+  --status-flagged-bg: #FEF2F2;
+  --status-flagged-text: #991B1B;
+  --status-flagged-border: #FECACA;
+
+  --negative-border: #C2410C;
+  --negative-bg: #FFF7ED;
+  --negative-text: #9A3412;
+
+  /* Confidence Rail Colors */
+  --conf-high: #1B4D3E;
+  --conf-medium: #B45309;
+  --conf-low: #7A8291;
+
+  /* Elevation (reserved for floating palettes and export modals only) */
+  --shadow-floating: 0 10px 30px -12px rgba(15, 23, 42, 0.14);
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout Dimensions */
+  --topbar-height: 56px;
+  --left-rail-width: 320px;
+  --right-inspector-width: 360px;
+
+  /* Density Spacing (Comfortable default) */
+  --card-pad: 16px;
+  --section-gap: 14px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+.dark,
+[data-theme='dark'] {
+  --bg-canvas: #0E1116;
+  --bg-surface: #151921;
+  --bg-subtle: #1C222D;
+  --border-hairline: #272F3D;
+  --text-primary: #F1F3F7;
+  --text-secondary: #A5B0C2;
+  --text-muted: #6D788B;
+  --accent-primary: #34D399;
+  --accent-primary-hover: #10B981;
+  --accent-secondary: #F59E0B;
+
+  --status-cited-bg: #064E3B;
+  --status-cited-text: #A7F3D0;
+  --status-cited-border: #065F46;
+
+  --status-inference-bg: #78350F;
+  --status-inference-text: #FDE68A;
+  --status-inference-border: #92400E;
+
+  --status-flagged-bg: #7F1D1D;
+  --status-flagged-text: #FECACA;
+  --status-flagged-border: #991B1B;
+
+  --negative-border: #FB923C;
+  --negative-bg: rgba(194, 65, 12, 0.14);
+  --negative-text: #FDBA74;
+
+  --conf-high: #34D399;
+  --conf-medium: #F59E0B;
+  --conf-low: #6D788B;
+
+  --shadow-floating: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+}
+
+[data-density='compact'] {
+  --card-pad: 11px;
+  --section-gap: 9px;
+}
+
